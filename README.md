@@ -13,8 +13,8 @@ preview. /science-glp-1-weight-loss/ on the live site redirects to the medical w
 both addresses exist here with that program's content.
 
 Facts are this office's: 518 North Hewitt Drive, Hewitt, TX 76643, (254) 235-0793, Monday to
-Thursday 8:30am to 6:00pm, Friday through Sunday closed. Specials are the three offers on the live
-specials page. Team bios and the four Google reviews are carried word for word. There is no
+Thursday 8:30am to 6:00pm, Friday through Sunday closed. Specials are the $59 and $89 massage offers on the live
+specials page (the $89 acupuncture special is Killeen and Georgetown East only). Team bios and the four Google reviews are carried word for word. There is no
 /insurance/ page on the live site, so it is not in the menu.
 
 - noindex,nofollow on every page and robots.txt Disallow: /
