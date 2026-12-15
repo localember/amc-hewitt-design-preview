@@ -103,7 +103,30 @@
   <div class="bhead"><div class="eyebrow e-green">Visit our office</div><h2>Find us in <span class="accent">Hewitt</span></h2><p>Anthony Medical &amp; Chiropractic Center, 518 North Hewitt Drive, Hewitt, TX 76643.</p></div>
   <div class="grid">
     <div class="map-embed"><iframe title="Map of Anthony Medical and Chiropractic Center, 518 North Hewitt Drive, Hewitt, TX 76643" src="https://www.google.com/maps?q=Anthony+Medical+%26+Chiropractic+Center,+518+North+Hewitt+Drive,+Hewitt,+TX+76643&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:30am to 6:00pm</td></tr><tr><td>Tuesday</td><td>8:30am to 6:00pm</td></tr><tr><td>Wednesday</td><td>8:30am to 6:00pm</td></tr><tr><td>Thursday</td><td>8:30am to 6:00pm</td></tr><tr><td>Friday</td><td>Closed</td></tr><tr><td>Saturday</td><td>Closed</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:30am to 6:00pm</td></tr><tr><td>Tuesday</td><td>8:30am to 6:00pm</td></tr><tr><td>Wednesday</td><td>8:30am to 6:00pm</td></tr><tr><td>Thursday</td><td>8:30am to 6:00pm</td></tr><tr><td>Friday</td><td>Closed</td></tr><tr><td>Saturday</td><td>Closed</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+<style>
+.amc-book[hidden]{display:none !important}
+.amc-book:not([hidden]){display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.amc-book .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+</style>
+<div class="amc-book" data-golive="2026-12-22T06:00:00Z" hidden>
+  <a class="btn btn-primary" data-href="https://clinic.patienthealthcenters.org/book?clinic=ANTHHW26CMTX" rel="noopener" target="_blank">New Patient? Book Online</a>
+  <a class="btn btn-dark" data-href="https://clinic.patienthealthcenters.org/schedule?code=ANTHHW26CMTX" rel="noopener" target="_blank">Existing Patient? Schedule Online</a>
+</div>
+<script>
+(function () {
+  var block = document.querySelector(".amc-book");
+  if (!block) return;
+  var when = Date.parse(block.getAttribute("data-golive") || "");
+  if (!(when > 0) || Date.now() < when) return;
+  var links = block.querySelectorAll("a[data-href]");
+  for (var i = 0; i < links.length; i++) {
+    links[i].setAttribute("href", links[i].getAttribute("data-href"));
+  }
+  block.removeAttribute("hidden");
+})();
+</script>
+</div>
   </div>
   <div class="center"><a class="btn btn-primary" href="special/">See New Patient Specials</a></div>
 </div></section>
