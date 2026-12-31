@@ -318,6 +318,9 @@ footer .logo-w{width:240px;margin-bottom:18px}
 .formbox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
 .formbox label{display:block;font:700 14px var(--head);margin:0 0 6px}
 .formbox input,.formbox textarea,.formbox select{width:100%;font:500 16px var(--body);padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#f0efed;margin-bottom:14px}
+.formbox label.check{display:flex;align-items:flex-start;gap:8px;font:500 13.5px/1.45 var(--body);margin:0 0 12px}
+.formbox label.check input{width:auto;flex:0 0 auto;margin:3px 0 0;padding:0;border:0;background:transparent}
+.formbox .consent-policy{font:500 13.5px/1.45 var(--body);margin:0 0 14px}
 .formbox .off{font-size:13.5px;color:var(--slate);margin:6px 0 0}
 .bio{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start;padding:40px 0;border-bottom:1px solid var(--line)}
 .bio:last-child{border-bottom:0}
